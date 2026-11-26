@@ -1,0 +1,939 @@
+/* Style utama Website KOPSIS SKALASMA 2026 */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Background foto gedung sekolah full screen */
+.bg-foto {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../images/background-sekolah.jpg');
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+}
+
+/* Versi hitam-putih untuk halaman awal */
+.bg-grayscale {
+    filter: grayscale(100%) contrast(1.05);
+}
+
+/* Lapisan gelap tipis supaya tulisan lebih jelas */
+.bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.22);
+    z-index: -1;
+}
+
+.bg-overlay-terang {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.12);
+    z-index: -1;
+}
+
+/* Logo sekolah pojok kiri atas */
+.logo-pojok {
+    width: 105px;
+    height: auto;
+    display: block;
+}
+
+/* Tombol hitam dengan border luar ungu dan cyan seperti desain Canva */
+.tombol-canva {
+    display: inline-block;
+    padding: 13px 42px;
+    border-radius: 50px;
+    border: 4px solid transparent;
+    background-image: linear-gradient(#000000, #000000), linear-gradient(135deg, #8c52ff, #a8ecff);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    color: #ffffff;
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.tombol-canva:hover {
+    opacity: 0.92;
+    transform: scale(1.03);
+}
+
+.tombol-kecil {
+    padding: 10px 26px;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.tombol-hijau {
+    color: #16e636;
+}
+
+.tombol-merah {
+    color: #e61c1c;
+}
+
+/* =========================================
+   1. HALAMAN LANDING (index.php)
+   ========================================= */
+.halaman-landing {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 36px 20px 52px;
+    text-align: center;
+}
+
+.judul-landing {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 86px;
+    line-height: 0.95;
+    letter-spacing: 3px;
+    color: #080808;
+    text-transform: uppercase;
+    text-shadow:
+        -1px -1px 0 #9d4edd,
+        1px -1px 0 #c77dff,
+        -1px 1px 0 #9d4edd,
+        1px 1px 0 #9be7ff,
+        0 0 10px rgba(157, 78, 221, 0.45);
+}
+
+.logo-tengah {
+    width: 200px;
+    height: auto;
+    margin: 18px 0;
+}
+
+.grup-tombol-landing {
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.grup-tombol-landing .tombol-canva {
+    min-width: 230px;
+    font-size: 34px;
+    padding: 14px 48px;
+}
+
+/* =========================================
+   2. HALAMAN LOGIN & DAFTAR
+   ========================================= */
+.header-atas {
+    padding: 18px 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.wadah-form-tengah {
+    min-height: calc(100vh - 130px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 20px 40px;
+}
+
+.panel-kaca {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    background: rgba(215, 215, 215, 0.48);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border-radius: 28px;
+    padding: 70px 36px 36px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+.ikon-user {
+    width: 96px;
+    height: 96px;
+    background: #000000;
+    border-radius: 50%;
+    position: absolute;
+    top: -48px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.ikon-kepala {
+    width: 30px;
+    height: 30px;
+    background: #ffffff;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+.ikon-badan {
+    width: 58px;
+    height: 36px;
+    background: #ffffff;
+    border-radius: 30px 30px 0 0;
+    margin-top: 6px;
+}
+
+.judul-panel {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 26px;
+    letter-spacing: 1px;
+    color: #111111;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.baris-input {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.baris-input label {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 24px;
+    color: #111111;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.baris-input input {
+    width: 100%;
+    border: none;
+    border-bottom: 3px solid #111111;
+    background: transparent;
+    font-size: 17px;
+    font-weight: bold;
+    color: #111111;
+    padding: 4px 4px;
+    outline: none;
+}
+
+.baris-input input:focus {
+    border-bottom-color: #6d28d9;
+}
+
+.grup-tombol-form {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.grup-tombol-form .tombol-canva {
+    font-size: 24px;
+    padding: 10px 30px;
+    min-width: 150px;
+}
+
+.link-bawah-form {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #111111;
+}
+
+.link-bawah-form a {
+    color: #111111;
+    text-decoration: underline;
+}
+
+/* =========================================
+   3. HALAMAN MENU UTAMA (menu.php)
+   ========================================= */
+.halaman-menu {
+    min-height: 100vh;
+    display: flex;
+}
+
+.menu-kiri {
+    width: 38%;
+    background: rgba(45, 45, 45, 0.72);
+    padding: 20px 28px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tulisan-welcome {
+    margin-top: 14px;
+    position: relative;
+}
+
+.teks-welcome {
+    font-family: 'Arial Black', 'Trebuchet MS', sans-serif;
+    font-size: 56px;
+    line-height: 1;
+    color: #d8c8b6;
+    letter-spacing: 1px;
+}
+
+.bungkus-the {
+    position: relative;
+    display: inline-block;
+}
+
+.teks-everyone {
+    font-family: 'Brush Script MT', 'Segoe Script', cursive;
+    font-style: italic;
+    font-size: 46px;
+    color: #9e1b1b;
+    position: absolute;
+    top: -12px;
+    left: 140px;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.teks-besar-menu {
+    font-family: 'Arial Black', 'Trebuchet MS', sans-serif;
+    font-size: 112px;
+    line-height: 0.88;
+    color: #d8c8b6;
+    letter-spacing: 2px;
+}
+
+.menu-keluar {
+    margin-top: 22px;
+}
+
+.menu-kanan {
+    width: 62%;
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+
+.banner-info {
+    display: block;
+    position: relative;
+    border: 6px solid #595959;
+    border-radius: 6px;
+    overflow: hidden;
+    text-decoration: none;
+    min-height: 230px;
+    background-color: #2f3b35;
+}
+
+.banner-info img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.65);
+}
+
+.teks-banner-info {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 90%;
+}
+
+.teks-banner-info h2 {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 54px;
+    line-height: 1.05;
+    letter-spacing: 3px;
+    color: #fdf6ec;
+    text-shadow: 0 0 12px rgba(255, 220, 180, 0.7), 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.teks-banner-info p {
+    margin-top: 6px;
+    font-size: 15px;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.grid-menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.kartu-menu {
+    border: 6px solid #595959;
+    border-radius: 6px;
+    background: #eef2f6;
+    color: #111111;
+    text-decoration: none;
+    padding: 10px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    min-height: 215px;
+    transition: transform 0.2s;
+}
+
+.kartu-menu:hover {
+    transform: translateY(-4px);
+    border-color: #8c52ff;
+}
+
+.kartu-menu span {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+}
+
+.kartu-menu img {
+    width: 100%;
+    max-width: 145px;
+    height: 120px;
+    object-fit: contain;
+    margin: 6px 0;
+}
+
+/* =========================================
+   4. HALAMAN DALAM (SERAGAM, STOK, JADWAL, PEMBAYARAN)
+   ========================================= */
+.halaman-dalam {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 36px;
+}
+
+.baris-atas-dalam {
+    padding: 18px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.judul-besar-kanan {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 68px;
+    letter-spacing: 3px;
+    color: #ead8c3;
+    text-transform: uppercase;
+    text-shadow: 0 0 14px rgba(255, 210, 165, 0.55), 2px 3px 6px rgba(0, 0, 0, 0.65);
+}
+
+.judul-atas-pita {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 62px;
+    letter-spacing: 2px;
+    color: #ead8c3;
+    padding: 0 32px;
+    margin-bottom: -8px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.pita-gelap {
+    width: 100%;
+    background: rgba(24, 24, 24, 0.78);
+    padding: 30px 32px;
+}
+
+/* Galeri seragam di seragam.php */
+.daftar-seragam {
+    display: grid;
+    gap: 16px;
+    align-items: stretch;
+}
+
+.carousel-seragam {
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 96px) / 7);
+    grid-template-columns: none;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    cursor: grab;
+    touch-action: pan-x;
+    user-select: none;
+}
+
+.carousel-seragam:active {
+    cursor: grabbing;
+}
+
+.carousel-seragam::-webkit-scrollbar {
+    display: none;
+}
+
+.kartu-seragam {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 0 28px 0 28px;
+    padding-bottom: 14px;
+    overflow: hidden;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    scroll-snap-align: start;
+}
+
+.foto-seragam-daun {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 0 28px 0 28px;
+    display: block;
+}
+
+.nama-seragam-kartu {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 19px;
+    letter-spacing: 0.5px;
+    color: #ead8c3;
+    margin: 10px 8px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tombol-seragam {
+    padding: 7px 16px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.kontrol-carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.titik-carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+}
+
+.titik-seragam {
+    width: 11px;
+    height: 11px;
+    border: 2px solid #ead8c3;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.titik-seragam.aktif {
+    width: 28px;
+    border-radius: 8px;
+    background: #ead8c3;
+}
+
+.tombol-carousel {
+    width: 44px;
+    height: 44px;
+    border: 2px solid #ead8c3;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.72);
+    color: #ead8c3;
+    font-size: 36px;
+    line-height: 34px;
+    cursor: pointer;
+}
+
+/* Halaman detail stok (stok.php) */
+.konten-stok {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 36px;
+    flex-wrap: wrap;
+}
+
+.kolom-foto-stok {
+    width: 220px;
+    text-align: center;
+}
+
+.kolom-foto-stok img {
+    width: 200px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 0 28px 0 28px;
+    border: 2px solid rgba(255, 255, 255, 0.45);
+}
+
+.kolom-foto-stok h2 {
+    margin-top: 12px;
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 24px;
+    color: #ead8c3;
+    letter-spacing: 1px;
+}
+
+.kolom-tabel-stok {
+    flex: 1;
+    min-width: 280px;
+}
+
+.subjudul-stok {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 32px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.tabel-stok {
+    width: 100%;
+    max-width: 440px;
+    border-collapse: collapse;
+    border: 2px solid #ffffff;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.tabel-stok th,
+.tabel-stok td {
+    border: 2px solid #ffffff;
+    padding: 13px 18px;
+    text-align: center;
+    font-size: 19px;
+    color: #ffffff;
+}
+
+.tabel-stok th {
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.kolom-aksi-stok {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.tombol-jadwal-besar {
+    font-size: 32px;
+    padding: 16px 34px;
+}
+
+.aksi-sekunder {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Halaman Jadwal & Pembayaran */
+.wadah-konten-pita {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.info-lokasi-box {
+    background: rgba(234, 216, 195, 0.16);
+    border-left: 5px solid #ead8c3;
+    padding: 14px 18px;
+    margin-bottom: 22px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.bungkus-tabel {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabel-data-umum {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #ffffff;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.tabel-data-umum th,
+.tabel-data-umum td {
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    padding: 12px 14px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.tabel-data-umum th {
+    background: rgba(255, 255, 255, 0.14);
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 19px;
+    letter-spacing: 1px;
+    color: #ead8c3;
+}
+
+.baris-dipilih {
+    background: rgba(140, 82, 255, 0.25);
+}
+
+.tata-pembayaran {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.kolom-tagihan {
+    flex: 2;
+    min-width: 300px;
+}
+
+.kolom-qr {
+    flex: 1;
+    min-width: 240px;
+    max-width: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+}
+
+.kolom-qr img {
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 6px;
+    margin: 10px 0;
+}
+
+.form-pilih-seragam {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.form-pilih-seragam select,
+.form-pilih-seragam input[type="number"] {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 2px solid #ead8c3;
+    background: #181818;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.kartu-total-bayar {
+    margin-top: 18px;
+    padding: 16px 20px;
+    border: 2px solid #ead8c3;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 10px;
+}
+
+.angka-total {
+    font-family: 'Impact', 'Arial Narrow', sans-serif;
+    font-size: 36px;
+    color: #a8ecff;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+.navigasi-bawah {
+    padding: 20px 32px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* =========================================
+   5. RESPONSIVE (TABLET & HP)
+   ========================================= */
+@media (max-width: 1050px) {
+    .carousel-seragam {
+        grid-auto-columns: calc((100% - 48px) / 4);
+    }
+
+    .teks-besar-menu {
+        font-size: 86px;
+    }
+
+    .teks-welcome {
+        font-size: 44px;
+    }
+
+    .teks-everyone {
+        left: 105px;
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 820px) {
+    .halaman-menu {
+        flex-direction: column;
+    }
+
+    .menu-kiri,
+    .menu-kanan {
+        width: 100%;
+    }
+
+    .menu-kiri {
+        padding: 20px;
+    }
+
+    .menu-kanan {
+        padding: 22px 18px;
+    }
+
+    .grid-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .carousel-seragam {
+        grid-auto-columns: calc((100% - 16px) / 2);
+    }
+
+    .konten-stok {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .tabel-stok {
+        margin: 0 auto;
+    }
+
+    .judul-besar-kanan,
+    .judul-atas-pita {
+        font-size: 46px;
+    }
+}
+
+@media (max-width: 560px) {
+    .judul-landing {
+        font-size: 50px;
+    }
+
+    .logo-tengah {
+        width: 150px;
+    }
+
+    .grup-tombol-landing {
+        gap: 18px;
+    }
+
+    .grup-tombol-landing .tombol-canva {
+        width: 100%;
+        max-width: 260px;
+        font-size: 26px;
+    }
+
+    .logo-pojok {
+        width: 78px;
+    }
+
+    .teks-welcome {
+        font-size: 36px;
+    }
+
+    .teks-everyone {
+        font-size: 30px;
+        left: 88px;
+        top: -10px;
+    }
+
+    .teks-besar-menu {
+        font-size: 64px;
+    }
+
+    .teks-banner-info h2 {
+        font-size: 36px;
+    }
+
+    .carousel-seragam {
+        grid-auto-columns: 82%;
+    }
+
+    .pita-gelap {
+        padding: 22px 18px;
+    }
+
+    .kontrol-carousel {
+        gap: 12px;
+    }
+
+    .tombol-jadwal-besar {
+        font-size: 22px;
+        padding: 12px 24px;
+    }
+
+    .judul-besar-kanan,
+    .judul-atas-pita {
+        font-size: 36px;
+    }
+
+    .pita-gelap {
+        padding: 20px 16px;
+    }
+
+    .tabel-data-umum th,
+    .tabel-data-umum td {
+        font-size: 14px;
+        padding: 9px 8px;
+    }
+
+    .kolom-qr {
+        max-width: 100%;
+        width: 100%;
+    }
+}
